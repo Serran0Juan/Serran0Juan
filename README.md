@@ -73,7 +73,11 @@ Audita la completitud y la calidad de carga de planillas operativas (campos sin 
 - **Pasante de Operaciones e Inventarios (Mejora de Procesos)**, hospital público de La Plata, desde 07/2025. Antes, pasante operativo de mantenimiento (11/2023 a 06/2025).
 - **Beca de Investigación en Lean Manufacturing**, UTN La Plata (03/2024 a 11/2024): diseñé y facilité simulaciones de una línea de producción para estudiantes de escuelas técnicas (desperdicios, cuellos de botella, tiempos de ciclo, capacidad y Kaizen).
 - **Ingeniería Industrial**, UTN FRLP: más del 80 % aprobado, fin de cursada estimado en 11/2027.
-- **Certificaciones y cursos:** Google Project Management (Coursera), Data Analytics y AI Automation Avanzado (Coderhouse), Data Science + IA (Fundación YPF, 160 horas, 08/2026 a 11/2026), SAP S/4HANA (SAP Learning, en curso).
+- **Certificaciones y cursos:**
+- Google Project Management (Coursera)
+- Data Analytics y AI Automation Avanzado (Coderhouse)
+- Data Science + IA (Fundación YPF, 160 horas, 08/2026 a 11/2026)
+- SAP S/4HANA (SAP Learning, en curso).
 
 ## Herramientas
 
@@ -95,20 +99,3 @@ Código privado. Los hice por fuera de mi trabajo en el hospital.
 
 [LinkedIn](https://www.linkedin.com/in/juan-serrano1)
 
-`React` `TypeScript` `SheetJS`
-
----
-
-## 🧰 Tecnologías
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
----
-
-📫 ¿Charlamos? Escribime por [LinkedIn](https://www.linkedin.com/in/juan-serrano1/)
