@@ -1,8 +1,6 @@
 # ¡Hola! Soy Juan Serrano 👋
 
-Estudiante avanzado de Ingeniería Industrial en la UTN La Plata. Me interesa planificar y mejorar operaciones con datos: inventarios, abastecimiento, planeamiento y mejora de procesos.
-
-Vivo en Berisso, Buenos Aires. Hoy trabajo en el área de operaciones de un hospital público de La Plata (pasantía), donde armé y sigo desarrollando un sistema de gestión de mantenimiento.
+Soy Juan Serrano, estudiante avanzado de Ingeniería Industrial en la UTN La Plata. Desarrollo herramientas para planificar operaciones, gestionar inventarios y analizar datos. Mi experiencia combina una implementación en un hospital público con proyectos de planificación industrial y pronóstico de demanda eléctrica.
 
 ---
 
