@@ -28,7 +28,7 @@ En uso desde septiembre de 2026. A fines de octubre: más de 55 usuarios registr
 
 [▶ Recorrido guiado](https://www.mantenimientoludovica.com.ar/demo/almacen?tour=1) · [Entrar a la demo](https://www.mantenimientoludovica.com.ar/demo/almacen)
 
-### 3. Seguimiento de equipos (prototipo)
+### 3. Seguimiento de equipos 
 
 **El problema:** la historia de cada equipo (fallas, paradas, repuestos usados, decisiones pendientes) no estaba reunida en un solo lugar.
 
